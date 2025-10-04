@@ -1,0 +1,38 @@
+# EditorConfig para el proyecto JsonEncriptación
+# Configuración para soporte completo de caracteres especiales
+
+root = true
+
+# Configuración para todos los archivos
+[*]
+charset = utf-8
+end_of_line = crlf
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Configuración específica para archivos C#
+[*.cs]
+indent_size = 4
+charset = utf-8-bom
+
+# Configuración para archivos Markdown
+[*.md]
+indent_size = 2
+charset = utf-8-bom
+trim_trailing_whitespace = false
+
+# Configuración para archivos JSON
+[*.json]
+indent_size = 2
+charset = utf-8
+
+# Configuración para archivos de proyecto
+[*.csproj]
+indent_size = 2
+charset = utf-8
+
+# Configuración para archivos de configuración
+[*.{yml,yaml}]
+indent_size = 2
+charset = utf-8
